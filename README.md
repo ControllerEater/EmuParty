@@ -14,6 +14,3 @@ EmuParty is a FOSS frontend for emulation, supporting most retro consoles. The f
 * Remote control
 * In-Game overlays
 * Music Player
-
-### The extent of AI use in this project
-AI was used in the creation of this project for research in the form of google, AI has not touched the code included in this project.
